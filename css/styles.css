@@ -1001,3 +1001,35 @@ select[aria-invalid="true"] {
 }
 
 .hero-audience { margin-top: 1.25rem; color: var(--lavender); font-weight: 500; }
+
+/* Home page type scale: H1 (hero) / H2 sections / H3 cards / one body size / one small size */
+.home-page .section h2 { font-size: clamp(2rem, 3.6vw, 3rem); }
+.home-page .path-card h3 { font-size: 1.5rem; }
+.home-page .lede,
+.home-page .hero .lede,
+.home-page .prose,
+.home-page .path-card p,
+.home-page .hero-audience { font-size: 1.125rem; line-height: 1.65; }
+.home-page .testimonial-card blockquote p { font-size: 1.25rem; }
+.home-page .btn,
+.home-page .path-more,
+.home-page .testimonial-card figcaption { font-size: 0.95rem; }
+
+.home-page .path-tag {
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--coral-deep);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.home-page .home-intro-call {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.95rem;
+  color: var(--plum);
+}
+.home-page .home-intro-call a {
+  color: var(--coral-deep);
+  text-decoration: underline;
+}
