@@ -34,12 +34,21 @@
 }
 
 .offer-kicker {
-  font-size: 0.7rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  position: absolute;
+  top: 0;
+  right: 1.25rem;
+  transform: translateY(-50%);
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--coral-deep);
+  background: var(--cream);
   color: var(--coral-deep);
+  font-size: 0.68rem;
+  line-height: 1.2;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
   font-weight: 600;
-  margin-bottom: 0.5rem;
+  white-space: nowrap;
 }
 
 .offer h2,

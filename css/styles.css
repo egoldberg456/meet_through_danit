@@ -1015,13 +1015,22 @@ select[aria-invalid="true"] {
 .home-page .path-more,
 .home-page .testimonial-card figcaption { font-size: 0.95rem; }
 
-.home-page .path-tag {
-  font-size: 0.7rem;
-  letter-spacing: 0.14em;
+.path-card { position: relative; }
+.home-page .path-card .path-tag {
+  position: absolute;
+  top: 0;
+  right: 1.25rem;
+  transform: translateY(-50%);
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  background: var(--coral-deep);
+  color: var(--white);
+  font-size: 0.68rem;
+  line-height: 1.2;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--coral-deep);
   font-weight: 600;
-  margin-bottom: 0.5rem;
+  white-space: nowrap;
 }
 .home-page .home-intro-call {
   text-align: center;
