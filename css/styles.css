@@ -1039,3 +1039,16 @@ select[aria-invalid="true"] {
 /* Home hero photo: tint dark tones to brand plum (photo: Pexels #10954773) */
 .home-page .hero-photo { position: relative; }
 .home-page .hero-photo::after { content: ""; position: absolute; inset: 0; background: #54213d; mix-blend-mode: lighten; pointer-events: none; }
+
+/* Home hero: fit within one desktop screen; photo fills its column instead of setting the height */
+@media (min-width: 800px) {
+  .home-page .hero { min-height: min(calc(100svh - 8.25rem), 44rem); }
+  .home-page .hero-photo { position: relative; overflow: hidden; }
+  .home-page .hero-photo img { position: absolute; inset: 0; }
+  .home-page .hero-copy { padding-block: clamp(2rem, 4vw, 3.25rem); }
+  .home-page .hero h1 { font-size: clamp(2.6rem, 4vw, 4.4rem); }
+  .home-page .hero .rule { margin: 1.25rem 0; }
+}
+
+/* Home: tighter vertical spacing between sections */
+.home-page .section { padding: clamp(3rem, 5vw, 4.5rem) 0; }
