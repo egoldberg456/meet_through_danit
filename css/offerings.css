@@ -198,3 +198,8 @@
 .personalized-invitation h3 { font-size: 1.5rem; margin-bottom: 0.65rem; }
 .personalized-invitation a { color: var(--coral-deep); }
 .more-support .offer-grid > .offer:only-child { grid-column: 1 / -1; }
+
+/* Tighter spacing: offerings start closer to the database band */
+.offerings-page .section { padding: clamp(3rem, 5vw, 4.5rem) 0; }
+.offerings-page .database-invitation + .offerings-section { padding-top: clamp(2rem, 3.5vw, 3rem); }
+.offerings-page .more-support { padding-top: 0; }
