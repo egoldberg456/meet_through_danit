@@ -1035,3 +1035,7 @@ select[aria-invalid="true"] {
 }
 
 .home-page .hero .hero-question { margin-bottom: 1.1em; }
+
+/* Home hero photo: tint dark tones to brand plum (photo: Pexels #10954773) */
+.home-page .hero-photo { position: relative; }
+.home-page .hero-photo::after { content: ""; position: absolute; inset: 0; background: #54213d; mix-blend-mode: lighten; pointer-events: none; }
