@@ -1052,3 +1052,14 @@ select[aria-invalid="true"] {
 
 /* Home: tighter vertical spacing between sections */
 .home-page .section { padding: clamp(3rem, 5vw, 4.5rem) 0; }
+
+/* Home testimonials: keep this block compact (overrides the general .home-page .section padding) */
+.home-page .who-section { padding-bottom: clamp(1.5rem, 3vw, 2.5rem); }
+.home-page .testimonials-intro { padding-top: clamp(1.5rem, 3vw, 2.5rem); padding-bottom: clamp(2rem, 4vw, 3rem); }
+.home-page .testimonials-intro h2 { margin-bottom: 0.5rem; }
+.home-page .testimonials-intro .actions { margin-top: 0.75rem; }
+
+/* Orange buttons: on hover, swap colors (cream fill, dark-orange text and outline) */
+.btn:not(.btn-outline):hover,
+.nav-cta:hover { background: var(--cream); color: var(--coral-deep) !important; border-color: var(--coral-deep); }
+.nav-cta { border: 1.5px solid transparent; }
