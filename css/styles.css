@@ -1033,3 +1033,5 @@ select[aria-invalid="true"] {
   color: var(--coral-deep);
   text-decoration: underline;
 }
+
+.home-page .hero .hero-question { margin-bottom: 1.1em; }
